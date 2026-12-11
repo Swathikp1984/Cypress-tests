@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "cypress": "^12.17.3",
+    "cypress-mochawesome-reporter": "^3.5.1"
+   
+  },
+  "scripts": {
+  "html-report" : "cypress run — — ../e2e — — browser chrome — — headed"
+}
+
+}
